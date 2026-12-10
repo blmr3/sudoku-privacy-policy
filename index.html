@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<!-- saved from url=(0078)file:///C:/Users/yunus/AndroidStudioProjects/MyApplication/privacy_policy.html -->
-<html lang="tr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Gizlilik Politikası – Sudoku</title>
   <style>
     body {
@@ -33,29 +33,54 @@
 <body>
 
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Uygulama: <strong>Sudoku</strong> &nbsp;|&nbsp; Geliştirici: Yunus Erkan &nbsp;|&nbsp; Son güncelleme: 10 Haziran 2026</p>
+<p class="meta">Uygulama: <strong>Sudoku</strong> &nbsp;|&nbsp; Geliştirici: Yunus Erkan &nbsp;|&nbsp; Son güncelleme: 10 Aralık 2026</p>
 
 <div class="highlight">
-  Bu uygulama kişisel bilgilerinizi üçüncü taraflarla <strong>paylaşmaz</strong>,
-  reklam ağlarına <strong>satmaz</strong> ve reklam <strong>göstermez</strong>.
+  Bu uygulama verilerinizi reklam ağlarına <strong>satmaz</strong> ve reklam
+  <strong>göstermez</strong>. Ancak sürüm 1.4'ten itibaren bir bulmacayı
+  tamamladığınızda <strong>takma adınız, avatarınız ve puanınız</strong>
+  liderlik tablolarına gönderilir ve uygulamadaki diğer oyunculara
+  <strong>açıkça görünür</strong>. Takma adınızı buna göre seçin.
 </div>
 
 <h2>1. Topladığımız Veriler</h2>
-<p>Uygulama yalnızca aşağıdaki verileri toplar:</p>
+<p><strong>Yalnızca cihazınızda kalan veriler:</strong></p>
 <ul>
   <li>
     <strong>Kullanıcı adı</strong> — kayıt sırasında girdiğiniz takma ad.
-    Yalnızca cihazınızda saklanır, sunucuya gönderilmez.
+    Uygulama şifre istemez ve e-posta ile hesap oluşturmaz.
   </li>
   <li>
-    <strong>Oyun kayıtları</strong> — çözdüğünüz bulmacaların zorluk seviyesi,
-    bulmaca numarası ve tamamlanma süresi. Yalnızca cihazınızda saklanır.
+    <strong>Oyun geçmişi</strong> — çözdüğünüz bulmacaların zorluk seviyesi,
+    bulmaca numarası, süresi, hata sayısı ve kazandığınız rozetler.
+  </li>
+</ul>
+<p>
+  <strong>Firebase sunucularına gönderilen veriler</strong> (yalnızca bir
+  bulmacayı tamamladığınızda, internet bağlantınız varsa):
+</p>
+<ul>
+  <li>
+    <strong>Liderlik kaydı</strong> — takma adınız, seçtiğiniz avatar, çözüm
+    süreniz, hata sayınız ve puanınız. Bu kayıt <em>herkese açıktır</em>:
+    uygulamadaki diğer oyuncular o bulmacanın liderlik tablosunda görebilir.
+    Zamanlı modda oynanan turlar liderlik tablolarına gönderilmez.
   </li>
   <li>
-    <strong>Anonim bulmaca istatistikleri</strong> — bir bulmacayı tamamladığınızda
-    yalnızca geçen süre (saniye cinsinden) Firebase sunucularına gönderilir.
-    Bu veri; kullanıcı adı, cihaz kimliği veya herhangi bir kişisel bilgi
-    <em>içermez</em>. Amacı topluluğun ortalama çözüm sürelerini hesaplamaktır.
+    <strong>Oyuncu profili</strong> — takma adınız, avatarınız, toplam puanınız,
+    çözülen bulmaca sayınız, toplam süreniz ve en uzun gün seriniz. Küresel
+    oyuncu sıralaması için kullanılır ve herkese açıktır.
+  </li>
+  <li>
+    <strong>Anonim hesap kimliği</strong> — Firebase Authentication tarafından
+    cihazınız için üretilen rastgele bir kimlik. Bu kimlik yalnızca
+    gönderdiğiniz kaydın sizin olduğunu doğrulamak için kullanılır; adınız,
+    e-postanız veya telefonunuzla bağlantısı yoktur ve reklam kimliği değildir.
+  </li>
+  <li>
+    <strong>Anonim bulmaca istatistikleri</strong> — bir bulmacanın kaç kez
+    çözüldüğü ve toplam süre. Bu veri kimseyle ilişkilendirilemez; amacı
+    topluluğun ortalama çözüm sürelerini hesaplamaktır.
   </li>
 </ul>
 
@@ -63,21 +88,33 @@
 <ul>
   <li>Ad, soyad, e-posta, telefon numarası</li>
   <li>Konum bilgisi</li>
-  <li>Cihaz tanımlayıcıları (IMEI, reklam kimliği vb.)</li>
+  <li>
+    Cihaz tanımlayıcıları (IMEI, reklam kimliği, seri numarası vb.) — yukarıda
+    anlatılan anonim hesap kimliği uygulamanın kendisi için üretilir, cihazı
+    tanımlamaz ve başka uygulamalarla paylaşılamaz
+  </li>
   <li>Kamera veya mikrofon erişimi</li>
   <li>Rehber, fotoğraf veya dosya içerikleri</li>
 </ul>
 
-<h2>3. Verilerin Saklanması</h2>
+<h2>3. Verilerin Saklanması ve Silinmesi</h2>
 <ul>
   <li>
-    <strong>Cihaz üzerindeki veriler</strong> (kullanıcı adı, oyun geçmişi):
-    Uygulamayı kaldırdığınızda tamamen silinir. Başka bir yerde yedek tutulmaz.
+    <strong>Cihaz üzerindeki veriler</strong> (kullanıcı adı, oyun geçmişi,
+    rozetler): Uygulamayı kaldırdığınızda tamamen silinir. Başka bir yerde yedek
+    tutulmaz.
   </li>
   <li>
-    <strong>Firebase'deki anonim istatistikler</strong>: Kişisel bilgi
-    içermediğinden bireysel silme talebi uygulanamaz; ancak toplu istatistikler
-    herhangi bir kullanıcıyla ilişkilendirilemez.
+    <strong>Liderlik kaydınız ve oyuncu profiliniz</strong>: Firebase'de süresiz
+    saklanır ve <em>uygulamayı kaldırmakla silinmez</em>. Silinmesini
+    istiyorsanız aşağıdaki iletişim adresine takma adınızla yazmanız yeterlidir;
+    talebiniz 30 gün içinde yerine getirilir. Uygulama içinden silme şu anda
+    mümkün değildir.
+  </li>
+  <li>
+    <strong>Firebase'deki anonim bulmaca istatistikleri</strong>: Hiçbir kişisel
+    bilgi içermediği ve tek bir sayaçta toplandığı için bireysel silme talebi
+    uygulanamaz; bu veriler hiçbir kullanıcıyla ilişkilendirilemez.
   </li>
 </ul>
 
@@ -95,8 +132,10 @@
 
 <h2>5. Üçüncü Taraf Hizmetler</h2>
 <p>
-  Uygulama, anonim bulmaca istatistiklerini depolamak için
-  <strong>Google Firebase Firestore</strong> hizmetini kullanır.
+  Uygulama, liderlik tablolarını, oyuncu profillerini ve anonim bulmaca
+  istatistiklerini depolamak için <strong>Google Firebase Firestore</strong>,
+  kaydınızın sizin olduğunu doğrulamak için de
+  <strong>Firebase Authentication</strong> (anonim oturum) hizmetini kullanır.
   Google'ın gizlilik politikasına
   <a href="https://policies.google.com/privacy" target="_blank">buradan</a>
   ulaşabilirsiniz.
@@ -118,7 +157,7 @@
 
 <h2>8. İletişim</h2>
 <p>
-  Gizlilik ile ilgili her türlü soru ve talebiniz için:<br>
+  Gizlilik ile ilgili her türlü soru ve talebiniz için:<br/>
   <a href="mailto:yunuserkan@gmail.com">yunuserkan@gmail.com</a>
 </p>
 
@@ -127,6 +166,5 @@
   <strong>com.yunuserkan.sudoku</strong> paket adıyla yayımlanmaktadır.
 </footer>
 
-
-
-</body></html>
+</body>
+</html>
